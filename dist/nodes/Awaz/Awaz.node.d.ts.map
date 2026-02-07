@@ -1,0 +1,1 @@
+{"version":3,"file":"Awaz.node.d.ts","sourceRoot":"","sources":["../../../src/nodes/Awaz/Awaz.node.ts"],"names":[],"mappings":"AAAA,OAAO,EACL,iBAAiB,EACjB,kBAAkB,EAClB,SAAS,EACT,oBAAoB,EAErB,MAAM,cAAc,CAAC;AAItB,qBAAa,IAAK,YAAW,SAAS;IACpC,WAAW,EAAE,oBAAoB,CAsT/B;IAEI,OAAO,CAAC,IAAI,EAAE,iBAAiB,GAAG,OAAO,CAAC,kBAAkB,EAAE,EAAE,CAAC;CAmGxE;AAED,eAAe,IAAI,CAAC"}
